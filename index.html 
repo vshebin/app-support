@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KofC Bellevue App Support</title>
+  <style>
+    body { font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 640px;
+           margin: 40px auto; padding: 0 20px; line-height: 1.55; color: #1c1c1e; }
+    h1 { color: #243f78; }
+    a { color: #243f78; }
+    footer { margin-top: 48px; font-size: 0.9em; color: #6b6b70; }
+  </style>
+</head>
+<body>
+  <h1>KofC Bellevue App Support</h1>
+  <p>Need help with the KofC Bellevue app? We're happy to help.</p>
+
+  <h2>Contact us</h2>
+  <p>Email: <a href="mailto:vshebin@gmail.com">vshebin@gmail.com</a></p>
+
+  <h2>Common questions</h2>
+  <p><strong>I can't see the member features.</strong> New accounts must verify their email and then be activated by a council admin.</p>
+  <p><strong>I forgot my password.</strong> Use "Forgot password?" on the sign-in screen. Accounts that sign in with Google have no password to reset.</p>
+  <p><strong>How do I delete my account?</strong> Open Profile, then Settings, then Delete account.</p>
+  <p><strong>How do I change my phone number?</strong> Open Profile and tap Phone number.</p>
+
+  <footer>
+    &copy; 2026 KofC Bellevue. All rights reserved.
+  </footer>
+</body>
+</html>
